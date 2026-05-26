@@ -3,12 +3,6 @@ pipeline {
 
     stages {
 
-        stage('Clone Code') {
-            steps {
-                git 'https://github.com/SahithiAngadi/devops-demo.git'
-            }
-        }
-
         stage('Build Docker Image') {
             steps {
                 sh 'sudo docker build -t devops-demo .'
